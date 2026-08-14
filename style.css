@@ -1,0 +1,155 @@
+body {
+  background-color: #0f0f1a;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Poppins, Inter;
+  text-align: left;
+  padding: 40px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+p {
+  color: #b0b0c0;
+  font-size: 16px;
+}
+
+.kolom-prestasi {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.kolom {
+  background-color: #1a1a2e;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 15px rgba(124,92,255,0.15);
+  text-align: left;
+  border: 1px solid #2a2a40
+}
+
+.kolom h3 {
+  color:#7c5cff;
+  border-bottom: 2px solid #7c5cff;
+  padding-bottom: 5px;
+}
+
+.navbar {
+  background-color: #1a1a2e;
+  padding: 15px;
+  text-align: center;
+  margin: -40px -40px 30px -40px;
+  border-bottom: 1px solid #2a2a40;
+}
+
+.navbar a {
+  color: #e0e0e0;
+  margin: 0 15px;
+  font-weight: bold;
+  background-color: transparent;
+  padding: 5px 10px;
+}
+
+
+.navbar a:hover {
+  background-color: #7c5cff;
+  color: 0f0f1a;
+  border-radius: 5px;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #ffffff;
+  border-left: 4px solid #7c5cff;
+  padding-left: 10px;
+}
+
+.timeline {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.item {
+  border-left: 3px solid #7c5cff;
+  padding-left: 20px;
+  padding-bottom: 25px;
+  position: relative;
+}
+
+.iten::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  background-color: #7c5cff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #7c5cff;
+}
+
+.item h3 {
+  margin-bottom: 3px;
+  color: #ffffff;
+}
+
+.tahun {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #7c5cff;
+  color: #0f0f1a;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+a:hover {
+  background-color: #6045d6;
+}
+
+.tombol-kontak {
+  background-color: #00d9a3;
+  color: #0f0f1a;
+}
+
+.tombol-kontak:hover {
+  background-color: #00b386;
+}
+
+.bar {
+  background-color: #1a1a2e;
+  border-radius: 10px;
+  height: 20px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  border: 1px solid #2a2a40;
+}
+
+.isi {
+  background: linear-gradient(90deg, #7c5cff#00d9a3);
+  height: 100%;
+  border-radius: 10px;
+}
+
+.skill p {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #e0e0e0;
+}
+
