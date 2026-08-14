@@ -7,14 +7,26 @@
   <body>
     <nav class="navbar">
       <a href="index.html">Home</a>
+      <a href="proyek.html">Proyek</a>
       <a href="kontak.html">Kontak</a>
     </nav>
     
-    <h1>Hubungi Saya di:</h1>
+    <h1 class="fade-in">Hubungi Saya di:</h1>
     <p>Email: ikmalfirmansyah988@gmail.com</p>
     <p>Instagram: ikmal._firmansyah</p>
     <p>No. HP: 085659848351</p>
 
+    <h2 class="fade-in">Kirim Pesan</h2>
+    <form class="form-kontak fade-in" action="https://formspree.io/f/xqpzlqag" method="POST">
+      <input type="text" name="nama" placeholder="Nama kamu" required>
+      <input type="email" name="email" placeholder="Email kamu" required>
+      <textarea name="pesan" placeholder="Tulis pesan di sini…" rows="5" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+
+    <a href="proyek.html">← Kembali ke Proyek</a>
     <a href="index.html">← Kembali ke Home</a>
+    
+    <script src="animasi.js"></script>
   </body>
 </html>

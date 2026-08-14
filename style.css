@@ -153,3 +153,58 @@ a:hover {
   color: #e0e0e0;
 }
 
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.form-kontak {
+  max-width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px
+}
+
+.form-kontak input,
+.form-kontak textarea {
+  background-color: #1a1a2e;
+  border: 1px solid #2a2a40;
+  border-radius: 8px;
+  padding: 12px;
+  color: #e0e0e0;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.form-kontak input::placeholder,
+.form-kontak textarea::placeholder {
+  color: #6b6b80
+}
+
+.form-kontak input:focus,
+.form-kontak textarea:focus {
+  outline: none;
+  border-color: #7c5cff;
+}
+
+.form-kontak button {
+  background-color: #00d9a3;
+  color: #0f0f1a;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.form-kontak button:hover {
+  background-color: #00b386;
+}
